@@ -18,13 +18,13 @@ def get_user_info():
     user_id = input("Enter user ID (1-10): ").strip()
 
     if not user_id.isdigit():
-        print("❌ User ID must be a number.")
+        print(" User ID must be a number.")
         return
 
     user_id = int(user_id)
 
     if user_id < 1 or user_id > 10:
-        print("❌ User ID must be between 1 and 10.")
+        print(" User ID must be between 1 and 10.")
         return
 
     url = f"https://jsonplaceholder.typicode.com/users/{user_id}"
@@ -183,7 +183,7 @@ def search_todos_by_status():
 
     # Show only first 10 to keep output readable
     for todo in todos[:10]:
-        status_icon = "✅" if todo["completed"] else "❌"
+        status_icon = "Done  " if todo["completed"] else "not. yet done  "
         print(f"{status_icon} {todo['title']}")
 
 
